@@ -155,7 +155,7 @@ This project provides a foundation for the next stage of the system, where **Gen
 
 **Sayali Vaidya**
 
-Information Technology Graduate | Data Science | Machine Learning | Generative AI
+| Data Science | Machine Learning | Generative AI
 
 **GitHub:** [Sayali Vaidya](https://github.com/sayalivadya1654-cell)
 
