@@ -21,16 +21,18 @@ st.set_page_config(
 # ============================================
 # LOAD MODEL
 # ============================================
-
-MODEL_PATH = "Models/random_forest_pipeline.pkl"
+MODEL_PATH = r"E:\Crop-Yield-Prediction\Models\random_forest_pipeline.pkl"
 
 try:
     model = joblib.load(MODEL_PATH)
+
+
 except Exception as e:
     st.error("❌ Model could not be loaded.")
+    st.error(f"Error: {e}")
     st.info(
-        "Please make sure random_forest_pipeline.pkl "
-        "exists inside the Models folder."
+        "Please check that random_forest_pipeline.pkl "
+        "exists inside E:\\Crop-Yield-Prediction\\Models\\"
     )
     st.stop()
 
