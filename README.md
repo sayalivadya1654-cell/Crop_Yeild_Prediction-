@@ -149,9 +149,11 @@ The project demonstrates a complete machine learning workflow:
 
 **Data → EDA → Preprocessing → Model Training → Model Comparison → Evaluation → Model Saving → Streamlit Deployment**
 
-This project provides a foundation for the next stage of the system, where **Generative AI and RAG-based agricultural assistance** can be integrated to provide knowledge-grounded recommendations along with crop yield predictions. 
+This project provides a foundation for the next stage of the system, where **Generative AI and RAG-based agricultural assistance** can be integrated to provide knowledge-grounded recommendations along with crop yield predictions.
 
-**Demo Link** : sayalivadya1654-cell-crop-yeild-prediction--app-iavyzj
+### 🔗 Demo
+
+**[Live Streamlit Demo](https://sayalivadya1654-cell-crop-yeild-prediction--app-iavyzj.streamlit.app/)**
 
 ## 👩‍💻 Author
 
