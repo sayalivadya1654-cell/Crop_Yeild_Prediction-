@@ -21,19 +21,22 @@ st.set_page_config(
 # ============================================
 # LOAD MODEL
 # ============================================
-MODEL_PATH = r"E:\Crop-Yield-Prediction\Models\random_forest_pipeline.pkl"
+from pathlib import Path
+import joblib
+import streamlit as st
+
+# Get the folder where app.py is located
+BASE_DIR = Path(__file__).resolve().parent
+
+# Path to model inside the GitHub project
+MODEL_PATH = BASE_DIR / "Models" / "random_forest_pipeline.pkl"
 
 try:
     model = joblib.load(MODEL_PATH)
 
-
 except Exception as e:
     st.error("❌ Model could not be loaded.")
     st.error(f"Error: {e}")
-    st.info(
-        "Please check that random_forest_pipeline.pkl "
-        "exists inside E:\\Crop-Yield-Prediction\\Models\\"
-    )
     st.stop()
 
 
