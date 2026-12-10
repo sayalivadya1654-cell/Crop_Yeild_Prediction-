@@ -1,11 +1,11 @@
+streamlit
 pandas
 numpy
-matplotlib
-seaborn
 scikit-learn
 xgboost
 joblib
-jupyter
-notebook
-streamlit
-openpyxl 
+shap
+langchain
+langgraph
+langchain-groq
+pydantic
