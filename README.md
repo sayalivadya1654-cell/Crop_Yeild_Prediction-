@@ -1,6 +1,6 @@
 # 🌾 CropYield AI — Intelligent Crop Yield Prediction & Decision Support System
 
-An end-to-end **Machine Learning + Generative AI application** that predicts crop yield, explains the model's prediction using **SHAP**, evaluates the predicted yield, and generates **AI-powered agricultural recommendations** using **LangChain and Groq LLM**.
+An end-to-end **Machine Learning + Generative AI application** that predicts crop yield, explains the model's prediction using **SHAP**, evaluates the predicted yield, and generates **AI-powered agricultural recommendations** using **LangChain and Groq LLM**.   
 
 The project combines **Machine Learning, Explainable AI, Generative AI, LangGraph, FastAPI, Streamlit, and Docker** into a complete AI application.
 
